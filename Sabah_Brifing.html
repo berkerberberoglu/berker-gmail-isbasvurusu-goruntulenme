@@ -157,7 +157,7 @@
 <div class="main-tabs">
   <button class="main-tab active" onclick="showTab('aksiyon',this)">🎯 Aksiyon <span class="tab-count" id="cnt-aksiyon">19</span></button>
   <button class="main-tab" onclick="showTab('profil',this)">👁️ Profil</button>
-  <button class="main-tab" onclick="showTab('redler',this)">❌ Redler <span class="tab-count" id="cnt-redler">65</span></button>
+  <button class="main-tab" onclick="showTab('redler',this)">❌ Redler <span class="tab-count" id="cnt-redler">64</span></button>
   <button class="main-tab done-tab" onclick="showTab('done',this)">✅ Tamamlanan <span class="tab-count done-tab">0</span></button>
 </div>
 
@@ -281,11 +281,40 @@
         <span class="status-chip waiting-chip" id="sahibinden3-waiting">⏳ Haber Bekleniyor</span>
       </div>
     </div>
+
+    <div class="interview-row" id="row-turkuvaz">
+      <div>
+        <div class="ir-date">Tarih: .ics ekte · 27 Tem'de geldi</div>
+        <span class="countdown-chip" style="background:#f59e0b30;color:#f59e0b">🆕 YENİ DAVET</span>
+      </div>
+      <div class="ir-info">
+        <div class="ir-company">Turkuvaz Medya Grubu</div>
+        <div class="ir-pos">Ticari Strateji Yöneticisi — Gamze Nursu Yetkin / Rana Pazarcık</div>
+        <div class="ir-btns">
+          <span class="ir-platform">Microsoft Teams</span>
+          <a class="ir-btn teams" href="https://teams.microsoft.com/meet/392300902924562?p=XtE4oQzOxsEq645mA7">Teams'e Katıl</a>
+          <button class="ir-btn done" onclick="markInterview('turkuvaz','done')">✓ Tamamlandı</button>
+          <button class="ir-btn waiting" onclick="markInterview('turkuvaz','waiting')">⏳ Haber Bekleniyor</button>
+        </div>
+        <span class="status-chip done-chip" id="turkuvaz-done">✓ Tamamlandı</span>
+        <span class="status-chip waiting-chip" id="turkuvaz-waiting">⏳ Haber Bekleniyor</span>
+      </div>
+    </div>
   </div>
 
   <!-- DİĞER AKSİYONLAR -->
   <div class="section">
     <div class="section-title"><span>⚡</span> Diğer Bekleyen Aksiyonlar</div>
+
+    <div class="card urgent" id="aksiyon-turkuvazform">
+      <div class="card-title">Turkuvaz Medya Grubu — İş Başvuru Formu ⚠️ MÜLAKAT ÖNCESİ DOLDURULMALI</div>
+      <div class="card-sub">isealimbasvuru@tmgrup.com.tr · 27 Temmuz 2026 10:44</div>
+      <div class="card-detail">Ticari Strateji Yöneticisi pozisyonu için mülakat öncesi online İş Başvuru Formu doldurulması isteniyor. Kullanıcı adı: bberberoglu@sabanciuniv.edu, şifre maille birlikte gönderildi. Aynı gün Teams mülakat daveti de geldi (bkz. yukarıdaki mülakat kutusu).</div>
+      <span class="tag red">Form Doldurulmalı</span>
+      <span class="tag yellow">Mülakat Öncesi</span><br>
+      <a class="action-btn meet" href="https://turkuvazisealim.tmgrup.com.tr/" target="_blank" style="background:#f97316">Formu Doldur →</a>
+      <button onclick="doneAksiyon('turkuvazform')" style="margin-top:8px;background:#22c55e22;border:1px solid #22c55e55;color:#22c55e;padding:6px 14px;border-radius:6px;font-size:12px;cursor:pointer;display:block">✓ Tamamlandı</button>
+    </div>
 
     <div class="card urgent" id="aksiyon-bundle">
       <div class="card-title">Bundle — Product Manager 🌟 ÖNE ÇIKAN ADAY — YANIT BEKLENİYOR</div>
@@ -408,6 +437,31 @@
 
     <div class="card info">
       <table style="width:100%;border-collapse:collapse;font-size:12px;">
+        <tr style="border-bottom:1px solid #334155">
+          <td style="padding:6px 4px;font-weight:600;color:#f87171">Innovance Consultancy</td>
+          <td style="padding:6px 4px;color:#94a3b8">Başvuru görüntülendi 👀</td>
+          <td style="padding:6px 4px;color:#f87171;white-space:nowrap;font-weight:700">28 Tem</td>
+        </tr>
+        <tr style="border-bottom:1px solid #334155">
+          <td style="padding:6px 4px;font-weight:600;color:#f87171">Mimeda</td>
+          <td style="padding:6px 4px;color:#94a3b8">Başvuru görüntülendi 👀</td>
+          <td style="padding:6px 4px;color:#f87171;white-space:nowrap;font-weight:700">28 Tem</td>
+        </tr>
+        <tr style="border-bottom:1px solid #334155">
+          <td style="padding:6px 4px;font-weight:600;color:#f87171">Beyaz Kağıt</td>
+          <td style="padding:6px 4px;color:#94a3b8">Başvuru görüntülendi 👀 (2. kez — 26 Tem'de de görüntülenmişti, aynı gün de başvurulmuştu)</td>
+          <td style="padding:6px 4px;color:#f87171;white-space:nowrap;font-weight:700">27 Tem</td>
+        </tr>
+        <tr style="border-bottom:1px solid #334155">
+          <td style="padding:6px 4px;font-weight:600;color:#fbbf24">BİM Birleşik Mağazalar A.Ş</td>
+          <td style="padding:6px 4px;color:#94a3b8">Başvuru görüntülendi 👀</td>
+          <td style="padding:6px 4px;color:#fbbf24;white-space:nowrap;font-weight:700">24 Tem</td>
+        </tr>
+        <tr style="border-bottom:1px solid #334155">
+          <td style="padding:6px 4px;font-weight:600;color:#fbbf24">BrandZone</td>
+          <td style="padding:6px 4px;color:#94a3b8">Başvuru görüntülendi 👀</td>
+          <td style="padding:6px 4px;color:#fbbf24;white-space:nowrap;font-weight:700">23 Tem</td>
+        </tr>
         <tr style="border-bottom:1px solid #334155">
           <td style="padding:6px 4px;font-weight:600;color:#f87171">getirfinans</td>
           <td style="padding:6px 4px;color:#94a3b8">Başvuru görüntülendi 👀 (⚠️tekrar — daha önce de görüntülemişti)</td>
@@ -1460,7 +1514,7 @@
   </div>
 </div>
 
-<div class="footer">Son güncelleme: 4 Temmuz 2026 · Claude tarafından oluşturuldu</div>
+<div class="footer">Son güncelleme: 28 Temmuz 2026 · Claude tarafından oluşturuldu</div>
 
 <script>
 function showTab(name, el) {
@@ -1504,7 +1558,7 @@ function markInterview(id, state) {
 }
 
 function applyInterviewStates() {
-  ['pazarama', 'scorp', 'sahibinden', 'sahibinden2', 'sahibinden3', 'yemeksepeti'].forEach(id => {
+  ['pazarama', 'scorp', 'sahibinden', 'sahibinden2', 'sahibinden3', 'yemeksepeti', 'turkuvaz'].forEach(id => {
     const state = INTERVIEW_STATES[id];
     if (state === 'done' || state === 'waiting') {
       const row = document.getElementById('row-' + id);
@@ -1527,7 +1581,8 @@ function moveToDoneTab(id, state) {
     sahibinden: { name: 'sahibinden.com', pos: 'Mülakat Daveti', date: '9 Haz 2026' },
     sahibinden2: { name: 'sahibinden.com — 2. Görüşme', pos: 'Tanışma · Kıdemli Kurumsal Gelir ve Segment Yönetimi Uzmanı', date: '11 Haz 2026' },
     sahibinden3: { name: 'sahibinden.com — 3. Görüşme', pos: 'Kıdemli Fiyatlandırma Uzmanı', date: '22 Haz 2026' },
-    yemeksepeti: { name: 'Yemeksepeti', pos: 'Marketing Campaigns Executive', date: '17 Haz 2026' }
+    yemeksepeti: { name: 'Yemeksepeti', pos: 'Marketing Campaigns Executive', date: '17 Haz 2026' },
+    turkuvaz: { name: 'Turkuvaz Medya Grubu', pos: 'Ticari Strateji Yöneticisi', date: '27 Tem 2026' }
   };
   const info = companies[id];
   if (!info) return;
