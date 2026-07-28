@@ -157,7 +157,7 @@
 <div class="main-tabs">
   <button class="main-tab active" onclick="showTab('aksiyon',this)">🎯 Aksiyon <span class="tab-count" id="cnt-aksiyon">19</span></button>
   <button class="main-tab" onclick="showTab('profil',this)">👁️ Profil</button>
-  <button class="main-tab" onclick="showTab('redler',this)">❌ Redler <span class="tab-count" id="cnt-redler">64</span></button>
+  <button class="main-tab" onclick="showTab('redler',this)">❌ Redler <span class="tab-count" id="cnt-redler">65</span></button>
   <button class="main-tab done-tab" onclick="showTab('done',this)">✅ Tamamlanan <span class="tab-count done-tab">0</span></button>
 </div>
 
@@ -306,6 +306,15 @@
   <div class="section">
     <div class="section-title"><span>⚡</span> Diğer Bekleyen Aksiyonlar</div>
 
+    <div class="card urgent" id="aksiyon-interpublic">
+      <div class="card-title">Interpublic Group — Head Growth Marketing 🌟 RECRUITER TEKLİFİ</div>
+      <div class="card-sub">career@interpublictalent.com · 16 Temmuz 2026</div>
+      <div class="card-detail">Global Talent Acquisition ekibinden gelen recruiter maili: "Head Growth Marketing" pozisyonu için gizli/kısa bir görüşme talep ediyorlar — bu hafta veya gelecek hafta 30 dakikalık bir çağrı için uygunluk soruyorlar. Henüz yanıt verilmemiş.</div>
+      <span class="tag green">Recruiter Teklifi</span>
+      <span class="tag yellow">Yanıt Gerekli</span><br>
+      <button onclick="doneAksiyon('interpublic')" style="margin-top:8px;background:#22c55e22;border:1px solid #22c55e55;color:#22c55e;padding:6px 14px;border-radius:6px;font-size:12px;cursor:pointer;display:block">✓ Yanıtladım</button>
+    </div>
+
     <div class="card urgent" id="aksiyon-turkuvazform">
       <div class="card-title">Turkuvaz Medya Grubu — İş Başvuru Formu ⚠️ MÜLAKAT ÖNCESİ DOLDURULMALI</div>
       <div class="card-sub">isealimbasvuru@tmgrup.com.tr · 27 Temmuz 2026 10:44</div>
@@ -417,15 +426,6 @@
       <button onclick="doneAksiyon('tiktok')" style="margin-top:8px;background:#22c55e22;border:1px solid #22c55e55;color:#22c55e;padding:6px 14px;border-radius:6px;font-size:12px;cursor:pointer;display:block">✓ Tamamlandı</button>
     </div>
 
-    <div class="card warning" id="aksiyon-garanti">
-      <div class="card-title">Garanti BBVA — Büyüme ve Müşteri Kazanımı Associate/Lead 🔥</div>
-      <div class="card-sub">Alarm ilanı · 5 Haziran 2026</div>
-      <div class="card-detail">Senin Turkcell Senior Acquisition & Growth Manager geçmişinle TAM UYUM. Henüz başvurulmadıysa hızlıca başvur.</div>
-      <span class="tag green">⭐⭐⭐⭐⭐ Tam Uyum</span>
-      <span class="tag blue">Garanti BBVA</span><br>
-      <a class="action-btn meet" href="https://www.linkedin.com/jobs/view/4422905005/" target="_blank" style="background:#22c55e">Hemen Başvur →</a>
-      <button onclick="doneAksiyon('garanti')" style="margin-top:8px;background:#22c55e22;border:1px solid #22c55e55;color:#22c55e;padding:6px 14px;border-radius:6px;font-size:12px;cursor:pointer;display:block">✓ Tamamlandı</button>
-    </div>
   </div>
 
 </div>
@@ -461,6 +461,11 @@
           <td style="padding:6px 4px;font-weight:600;color:#fbbf24">BrandZone</td>
           <td style="padding:6px 4px;color:#94a3b8">Başvuru görüntülendi 👀</td>
           <td style="padding:6px 4px;color:#fbbf24;white-space:nowrap;font-weight:700">23 Tem</td>
+        </tr>
+        <tr style="border-bottom:1px solid #334155">
+          <td style="padding:6px 4px;font-weight:600;color:#94a3b8">Qpien</td>
+          <td style="padding:6px 4px;color:#94a3b8">Başvuru görüntülendi 👀</td>
+          <td style="padding:6px 4px;color:#94a3b8;white-space:nowrap;font-weight:700">16 Tem</td>
         </tr>
         <tr style="border-bottom:1px solid #334155">
           <td style="padding:6px 4px;font-weight:600;color:#f87171">getirfinans</td>
@@ -895,6 +900,15 @@
 
     <div class="card red-card">
       <table class="red-table">
+        <tr>
+          <td>❌</td>
+          <td>
+            <div class="rt-company">Garanti BBVA</div>
+            <div class="rt-pos">Büyüme ve Müşteri Kazanımı - Associate/Lead</div>
+            <div class="rt-reason">Kurumsal red maili (Kariyer@garantibbva.com.tr) — "değerlendirmemiz sonucunda... olumlu yanıt veremiyoruz"</div>
+          </td>
+          <td class="rt-date">15 Tem</td>
+        </tr>
         <tr>
           <td>❌</td>
           <td>
@@ -1488,6 +1502,17 @@
       <div style="text-align:center;color:#475569;padding:30px 0;font-size:13px;">
         Henüz tamamlanan mülakat yok.<br>
         <span style="font-size:11px">Aksiyon sekmesindeki mülakatları tamamladıktan sonra buraya taşınacak.</span>
+      </div>
+    </div>
+
+    <!-- Pazarama 2. görüşme + süreç devam ediyor (önceden) -->
+    <div class="done-card">
+      <div class="dc-header">
+        <div>
+          <div class="dc-company">Pazarama — CRM ve Pazarlama Otomasyon Case Sunumu</div>
+          <div class="dc-detail">22 Temmuz 2026 · Case çalışması tamamlanıp gönderildi (19 Tem), Sorwe testleri de tamamlandı. Süreç referans/Findeks kontrolüne kadar ilerledi (23 Tem'de bilgiler paylaşıldı) — devam ediyor.</div>
+        </div>
+        <span class="dc-chip waiting">⏳ Haber Bekleniyor</span>
       </div>
     </div>
 
