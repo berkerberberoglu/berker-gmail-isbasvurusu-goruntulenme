@@ -138,9 +138,9 @@
 <div class="stats-row">
   <div class="stat red"><div class="stat-num">0</div><div class="stat-label">Mülakat (7 gün)</div></div>
   <div class="stat yellow"><div class="stat-num">0</div><div class="stat-label">Test/Wingfinder Bekliyor</div></div>
-  <div class="stat red"><div class="stat-num" id="redCount">3</div><div class="stat-label">Toplam Red (7 gün)</div></div>
-  <div class="stat green"><div class="stat-num">117</div><div class="stat-label">Başvuru (7 gün)</div></div>
-  <div class="stat blue"><div class="stat-num">6</div><div class="stat-label">Başvuru Görüntüleme</div></div>
+  <div class="stat red"><div class="stat-num" id="redCount">5</div><div class="stat-label">Toplam Red (7 gün)</div></div>
+  <div class="stat green"><div class="stat-num">125</div><div class="stat-label">Başvuru (7 gün)</div></div>
+  <div class="stat blue"><div class="stat-num">7</div><div class="stat-label">Başvuru Görüntüleme</div></div>
   <div class="stat purple"><div class="stat-num">0</div><div class="stat-label">Yeni CV İlgisi</div></div>
 </div>
 
@@ -155,9 +155,9 @@
 
 <!-- ANA TABS -->
 <div class="main-tabs">
-  <button class="main-tab active" onclick="showTab('aksiyon',this)">🎯 Aksiyon <span class="tab-count" id="cnt-aksiyon">2</span></button>
+  <button class="main-tab active" onclick="showTab('aksiyon',this)">🎯 Aksiyon <span class="tab-count" id="cnt-aksiyon">3</span></button>
   <button class="main-tab" onclick="showTab('profil',this)">👁️ Profil</button>
-  <button class="main-tab" onclick="showTab('redler',this)">❌ Redler <span class="tab-count" id="cnt-redler">3</span></button>
+  <button class="main-tab" onclick="showTab('redler',this)">❌ Redler <span class="tab-count" id="cnt-redler">5</span></button>
   <button class="main-tab done-tab" onclick="showTab('done',this)">✅ Tamamlanan <span class="tab-count done-tab">0</span></button>
 </div>
 
@@ -178,6 +178,14 @@
   <!-- DİĞER AKSİYONLAR -->
   <div class="section">
     <div class="section-title"><span>⚡</span> Diğer Bekleyen Aksiyonlar</div>
+
+    <div class="card warning" id="aksiyon-macfit">
+      <div class="card-title">MACFit (Mars Athletic Club) — Marketing Communications Manager · Profil adımı</div>
+      <div class="card-sub">notifier@peoplise.com · 29 Aralık 2026</div>
+      <div class="card-detail">Yönlendirilen soruları <strong>3 Ocak 2027 23:59</strong>'a kadar yanıtla. Maildeki "Başla" butonunu kullan. "Şimdi Başvur" ile soruları zaten yanıtladıysan buton aktif olmaz, başvurun ulaşmıştır.</div>
+      <span class="tag yellow">Son gün: 3 Ocak</span><br>
+      <button onclick="doneAksiyon('macfit')" style="margin-top:8px;background:#22c55e22;border:1px solid #22c55e55;color:#22c55e;padding:6px 14px;border-radius:6px;font-size:12px;cursor:pointer;display:block">✓ Tamamlandı</button>
+    </div>
 
     <div class="card warning" id="aksiyon-apple">
       <div class="card-title">Apple — Partner Communications Manager, Türkiye ⭐ KAYDEDİLEN İLAN</div>
@@ -208,6 +216,11 @@
 
     <div class="card info">
       <table style="width:100%;border-collapse:collapse;font-size:12px;">
+        <tr>
+          <td style="padding:6px 4px;font-weight:600;color:#f87171">İlko Pharmaceuticals</td>
+          <td style="padding:6px 4px;color:#94a3b8">Başvurun görüntülendi 👀</td>
+          <td style="padding:6px 4px;color:#f87171;white-space:nowrap;font-weight:700">28 Ara</td>
+        </tr>
         <tr>
           <td style="padding:6px 4px;font-weight:600;color:#f87171">JUVECO (Juvera - Radix)</td>
           <td style="padding:6px 4px;color:#94a3b8">Başvurun görüntülendi 👀</td>
@@ -245,14 +258,15 @@
       <div class="section-title"><span>📨</span> Son 7 Günün Başvuruları</div>
       <div class="card info">
         <div class="card-detail">
+          <strong>29 Aralık (5):</strong> DenizBank · Gizli Şirket (Loyalty &amp; Engagement Manager) · SETCARD · Grup Baby · Lucida AI<br>
+          <strong>28 Aralık (12):</strong> Hiwell · CarrefourSA ×2 · ORZAX · Groupe SEB · Multinet · Hepsiburada · Şok Marketler · LC Waikiki · n11 · Tibula Consulting · Yemeksepeti<br>
           <strong>25 Aralık (41):</strong> İlko Pharmaceuticals · CarrefourSA · TikTok · DenizBank ×3 · Alshaya Group Avrasya · Gizli Şirket (Fintech) · Gizli ×2 · ebebek · Eminevim · QNB Türkiye ×2 · BİM · TEB ×2 · Aydınlı Grup · Jolly Tur · Yapı Kredi Yatırım · ASUS ×2 · Yemeksepeti · BB Perakende · Complead · ESFA Grup · Albaraka Türk · Bupa Türkiye · OBSS · Yapı Kredi · Massive Bio · Ticimax · Align Technology · Algomarketing · Cypher Games · team.blue · Circle Games · Cambly · PlusMinusOne · Paribu · Edenred Türkiye<br>
           <strong>24 Aralık (28):</strong> getirfinans ×2 · Aydınlı Grup · Sanipak · Doğuş Hospitality &amp; Retail Group · Reed Recruitment Türkiye · n11 · Yıldız Tech · Bvlgari · Bupa Türkiye · DenizBank · JUVECO · KoçZer · Lesaffre · SAYA HOLDİNG · Meditopia · Trendyol (Delivery Business Development Professionals) · Sütaş · inavitas · Aksigorta ×2 · Hepsiburada · Marlin Spor · Groupe SEB · Hadi Katılım Bankası · Michael Page (E-Ticaret ve Dijital Pazarlama Yöneticisi) · Uber Eats Trendyol Go · Fugo Games<br><br>
           <strong>23 Aralık (7):</strong> NOCTURNE · TikTok ×2 · Aksigorta · Bupa Acıbadem Sigorta · ING Türkiye · Grand Games (Senior Growth Specialist)<br><br>
           <strong>22 Aralık (32):</strong> DenizBank ×2 · TEB · MANGO · Sütaş Grubu · Gratis · Skechers Türkiye · SigortaSepeti · Gümüşdoğa Su Ürünleri · MedSalus Sağlık Hizmetleri · Live Consulting &amp; Academy · Santa Farma Pharmaceuticals · KARFO KARACASULU · Vatkalı · Gizli Şirket · COMMUNITÉ · WIWIFY · Teknosa · iGA Istanbul Airport · Massive Marine AI · Polat Enerji · Alliance Healthcare Türkiye · DEVA Holding · Smart Güneş Teknolojileri · Gocmenvizesi.com · BiletBank · GFC Loyalty · AGT Ağaç · Fever · Pergrowth · Peak (Marketing Specialist) · Soner Düzgüner<br><br>
-          <strong>21 Aralık (9):</strong> SETCARD · TikTok · Anker Innovations · Bupa Türkiye · Hepiyi Sigorta · Pluxee Türkiye · Hesapkurdu · Allianz · Trendyol (Marketplace Development Professionals)<br><br>
-          <span style="color:#fbbf24">⚠️ Aynı şirkete birden fazla başvuru: TikTok, DenizBank, Bupa, Trendyol, getirfinans, Aksigorta, Sütaş, QNB, TEB, ASUS, Yapı Kredi (farklı pozisyonlar olabilir).</span>
+          <span style="color:#fbbf24">⚠️ Aynı şirkete birden fazla başvuru: TikTok, DenizBank, Bupa, Trendyol, getirfinans, Aksigorta, Sütaş, QNB, TEB, ASUS, Yapı Kredi, CarrefourSA (farklı pozisyonlar olabilir).</span>
         </div>
-        <span class="tag green">Toplam 117 başvuru (son 7 gün)</span>
+        <span class="tag green">Toplam 125 başvuru (son 7 gün)</span>
       </div>
     </div>
   </div>
@@ -261,10 +275,28 @@
 <!-- ===== REDLER PANELİ ===== -->
 <div class="tab-panel" id="panel-redler">
   <div class="section">
-    <div class="section-title"><span>❌</span> Son 7 Günün Red Listesi (3 adet) — en yeni üstte</div>
+    <div class="section-title"><span>❌</span> Son 7 Günün Red Listesi (5 adet) — en yeni üstte</div>
 
     <div class="card red-card">
       <table class="red-table">
+        <tr>
+          <td>❌</td>
+          <td>
+            <div class="rt-company">Paribu</div>
+            <div class="rt-pos">Specialist, Growth (CRM)</div>
+            <div class="rt-reason">"Sana şu an için olumlu dönemiyoruz." Özgeçmişin aday havuzunda tutulacak.</div>
+          </td>
+          <td class="rt-date">29 Ara</td>
+        </tr>
+        <tr>
+          <td>❌</td>
+          <td>
+            <div class="rt-company">Grand Games</div>
+            <div class="rt-pos">Pozisyon adı mailde yazmıyor</div>
+            <div class="rt-reason">"Şu an için ilerlememe kararı aldık."</div>
+          </td>
+          <td class="rt-date">28 Ara</td>
+        </tr>
         <tr>
           <td>❌</td>
           <td>
@@ -342,7 +374,7 @@
   </div>
 </div>
 
-<div class="footer">Son güncelleme: 28 Aralık 2026 · Claude tarafından oluşturuldu</div>
+<div class="footer">Son güncelleme: 29 Aralık 2026 · Claude tarafından oluşturuldu</div>
 
 <script>
 function showTab(name, el) {
